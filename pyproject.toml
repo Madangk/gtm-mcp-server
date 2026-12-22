@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gtm-mcp-server"
+version = "1.0.0"
+description = "Sales and go-to-market tools for Claude over MCP: buying signals, MEDDPICC scoring, ROI and usage-to-commit."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Madan Gopal Koushik" }]
+keywords = ["mcp", "claude", "sales", "gtm", "meddpicc", "revops"]
+dependencies = ["mcp>=2.0,<3"]
+
+[project.urls]
+Homepage = "https://github.com/Madangk/gtm-mcp-server"
+
+[project.scripts]
+gtm-mcp = "gtm_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["gtm_mcp"]
